@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="media/trailer.mp4"><img src="media/preview.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
-  <a href="media/trailer.mp4"><b>▶ Watch the full trailer with sound</b></a> (90 seconds)
+  <a href="https://cdn.jsdelivr.net/gh/sh1lll/dexta-app@v0.2.0/media/trailer.mp4"><img src="media/preview.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/sh1lll/dexta-app@v0.2.0/media/trailer.mp4"><b>▶ Watch the full trailer with sound</b></a> (90 seconds)
 </p>
 
 ## Beyond the trailer
