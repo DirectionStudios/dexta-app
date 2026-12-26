@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Dexta A3 D3 inverted</title><g transform="translate(0,0) scale(1)"><rect width="512" height="512" rx="113" fill="#141415"/>
+<defs><clipPath id="m3"><path d="M58.2,138.2 H152.4 A117.75,117.75 0 0 1 152.4,373.7 H58.2 Z"/></clipPath></defs>
+<g clip-path="url(#m3)">
+<rect x="58.2" y="138.2" width="28.3" height="235.5" fill="#f2f2f2"/>
+<rect x="58.2" y="138.2" width="260" height="31.1" fill="#f2f2f2"/>
+<rect x="100.6" y="189.3" width="260" height="31.1" fill="#5d606b"/>
+<rect x="100.6" y="240.4" width="260" height="31.1" fill="#988aba"/>
+<rect x="100.6" y="291.5" width="260" height="31.1" fill="#5d606b"/>
+<rect x="58.2" y="342.6" width="260" height="31.1" fill="#f2f2f2"/>
+</g>
+<line x1="307.8" y1="205.4" x2="453.8" y2="351.4" stroke="#988aba" stroke-width="40.4" stroke-linecap="round"/>
+<line x1="307.8" y1="205.4" x2="453.8" y2="351.4" stroke="#110909" stroke-width="31.1" stroke-linecap="round"/>
+<line x1="307.8" y1="351.4" x2="453.8" y2="205.4" stroke="#2a2e36" stroke-width="43.2" stroke-linecap="round"/>
+<line x1="307.8" y1="351.4" x2="453.8" y2="205.4" stroke="#ffffff" stroke-width="31.1" stroke-linecap="round"/></g></svg>
