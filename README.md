@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DirectionStudios/dexta-app/releases/latest"><img src="media/download.svg" width="160" alt="Download"></a><br>
+  <a href="https://github.com/DirectionStudios/dexta-app/releases/latest"><img src="media/download-button.svg" width="160" alt="Download"></a><br>
   <sub>Free for your own use · No account</sub>
 </p>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/dexta-app@970cc8d5dc37ae385e38281a8892a527721991de/media/trailer.mp4"><img src="media/preview.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/dexta-app@970cc8d5dc37ae385e38281a8892a527721991de/media/trailer.mp4"><img src="media/trailer-clip.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
   <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/dexta-app@970cc8d5dc37ae385e38281a8892a527721991de/media/trailer.mp4"><b>▶ Watch the full trailer with sound</b></a> (90 seconds)
 </p>
 
