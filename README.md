@@ -2,18 +2,17 @@
 <h1 align="center">Dexta</h1>
 
 <p align="center">
-  A financial charting and analysis platform with order flow, options, practice trading, backtesting and an AI copilot,<br>
-  which turn it into a full trading workstation that runs on your own computer.
+  A financial charting and analysis platform.
 </p>
 
 <p align="center">
-  <a href="https://github.com/sh1lll/dexta-app/releases/latest"><img src="media/download.svg" width="350" alt="Download for Mac, Windows and Linux"></a><br>
-  <sub>Free for your own use · No account · Bitcoin opens live on first start</sub>
+  <a href="https://github.com/DirectionStudios/dexta-app/releases/latest"><img src="media/download.svg" width="350" alt="Download for Mac, Windows and Linux"></a><br>
+  <sub>Free for your own use · No account</sub>
 </p>
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/sh1lll/dexta-app@v0.2.0/media/trailer.mp4"><img src="media/preview.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
-  <a href="https://cdn.jsdelivr.net/gh/sh1lll/dexta-app@v0.2.0/media/trailer.mp4"><b>▶ Watch the full trailer with sound</b></a> (90 seconds)
+  <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/dexta-app@v1.0.0/media/trailer.mp4"><img src="media/preview.webp" width="100%" alt="Silent clip from the Dexta trailer; click for the full trailer with sound"></a><br>
+  <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/dexta-app@v1.0.0/media/trailer.mp4"><b>▶ Watch the full trailer with sound</b></a> (90 seconds)
 </p>
 
 ## Beyond the trailer
@@ -79,7 +78,7 @@
 
 ## Install
 
-| Computer | [Latest release](https://github.com/sh1lll/dexta-app/releases/latest) | First start |
+| Computer | [Latest release](https://github.com/DirectionStudios/dexta-app/releases/latest) | First start |
 |---|---|---|
 | Mac, M1 or later | `Dexta-<version>-arm64.dmg` | Drag to Applications and open. Then System Settings › Privacy & Security › **Open Anyway** |
 | Mac, Intel | `Dexta-<version>.dmg` | Same as above |
@@ -98,7 +97,7 @@ Compare its SHA-256 with `SHA256SUMS` on the release page: `shasum -a 256 <file>
 
 </details>
 
-**Found a problem?** Open an [issue](https://github.com/sh1lll/dexta-app/issues). Issues are public, so never post passwords, keys or account numbers.
+**Found a problem?** Open an [issue](https://github.com/DirectionStudios/dexta-app/issues). Issues are public, so never post passwords, keys or account numbers.
 
 <sub>© 2026 Dexta. All rights reserved. Free to use yourself; do not copy, share or resell it. Share this page instead of the file.
 [License](LICENSE). Dexta is independent and not affiliated with the companies named here.</sub>
