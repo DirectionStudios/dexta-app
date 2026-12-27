@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DirectionStudios/dexta-app/releases/latest"><img src="media/download.svg" width="350" alt="Download for Mac, Windows and Linux"></a><br>
+  <a href="https://github.com/DirectionStudios/dexta-app/releases/latest"><img src="media/download.svg" width="160" alt="Download"></a><br>
   <sub>Free for your own use · No account</sub>
 </p>
 
